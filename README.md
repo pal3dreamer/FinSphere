@@ -1,16 +1,57 @@
-# finance
+# Finance Manager
 
-A new Flutter project.
+A personal finance management application built with Flutter. Track daily expenses, manage budgets, and analyze spending patterns with an intuitive interface.
+
+## Features
+
+- **Expense Tracking** - Record expenses with titles, amounts, categories, dates, and notes
+- **Budget Management** - Set and monitor monthly budgets with spending limits
+- **Categories** - Organize expenses into customizable categories
+- **Analytics** - Visualize spending patterns with interactive charts
+- **Recurring Expenses** - Track recurring payments (daily, weekly, monthly)
+- **Data Export** - Export financial data to CSV for external analysis
+- **Dark/Light Theme** - Full theme support with system preference detection
+
+## Tech Stack
+
+- **Framework**: Flutter
+- **State Management**: Riverpod
+- **Local Database**: Hive
+- **Charts**: fl_chart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK 3.10+
+- Dart SDK 3.10+
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd finance
+```
+
+2. Install dependencies
+```bash
+flutter pub get
+```
+
+3. Run the app
+```bash
+flutter run
+```
+
+## Project Structure
+
+```
+lib/
+├── core/               # Constants, theme, utilities
+├── data/               # Data layer (models, repositories impl, datasources)
+├── domain/             # Domain layer (entities, repository interfaces)
+├── presentation/       # UI layer (pages, widgets, providers)
+├── app.dart            # App configuration
+└── main.dart           # Entry point
+```
