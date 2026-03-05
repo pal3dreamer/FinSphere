@@ -55,3 +55,18 @@ lib/
 ├── app.dart            # App configuration
 └── main.dart           # Entry point
 ```
+
+
+## Screenshots
+<div align="center">
+<img width="45%" alt="Screenshot_1772705632" src="https://github.com/user-attachments/assets/a8b2e705-15df-49f9-8cae-45b572588c8b" />
+<img width="45%" alt="Screenshot_1772705645" src="https://github.com/user-attachments/assets/6b9841c1-8e24-4ad7-b8c9-9392fef089c7" />
+  </div>
+ <div align="center"> 
+<img width="45%" alt="Screenshot_1772705650" src="https://github.com/user-attachments/assets/80ee044f-80c1-4bf3-8051-08fe14102f55" />
+<img width="45%" alt="Screenshot_1772705655" src="https://github.com/user-attachments/assets/c1ba1008-05fd-4aa9-9718-d7a450bb1bda" />
+</div>
+<div align="center">
+  <img width="45%" alt="Screenshot_1772705658" src="https://github.com/user-attachments/assets/2c6579c9-4890-4448-9d85-246a3578425d" />
+</div>
+
