@@ -30,8 +30,8 @@ A personal finance management application built with Flutter. Track daily expens
 
 1. Clone the repository
 ```bash
-git clone <repository-url>
-cd finance
+git clone https://github.com/pal3dreamer/FinSphere.git
+cd Finsphere
 ```
 
 2. Install dependencies
